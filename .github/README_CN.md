@@ -20,7 +20,7 @@ paru -S rrwm-bin
 可通过 [acooliodude-overlay](https://codeberg.org/ACoolioDude/acooliodude-overlay) 安装（感谢 [@ACoolioDude](https://codeberg.org/ACoolioDude) 的打包与支持）：
 
 ```bash
-sudo eselect repository add acooliodude-overlay git https://codeberg.org/ACoolioDude/acooliodude-overlay.git
+sudo eselect repository enable acooliodude-overlay
 sudo emaint sync -r acooliodude-overlay
 sudo emerge --ask gui-wm/rrwm
 ```
