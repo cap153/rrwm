@@ -30,7 +30,7 @@ paru -S rrwm-bin
 Available in the [acooliodude-overlay](https://codeberg.org/ACoolioDude/acooliodude-overlay) (thanks to [@ACoolioDude](https://codeberg.org/ACoolioDude)):
 
 ```bash
-sudo eselect repository add acooliodude-overlay git https://codeberg.org/ACoolioDude/acooliodude-overlay.git
+sudo eselect repository enable acooliodude-overlay
 sudo emaint sync -r acooliodude-overlay
 sudo emerge --ask gui-wm/rrwm
 ```
